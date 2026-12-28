@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sketch Viz"
+  short_description: "Narrate hand-drawn animations with optional captions"
+  default_prompt: "Use $sketch-viz to show how these numbers changed over time in a short hand-drawn video."

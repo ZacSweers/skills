@@ -1,0 +1,14 @@
+{
+  "title": "Daily trips",
+  "symbol": "clock",
+  "note": "Sample data",
+  "start": "Mon",
+  "end": "Sun",
+  "relativeTo": "Bike",
+  "rows": [
+    { "label": "Bike", "icon": "bike", "color": "purple", "values": [450, 398, 334, 302, 333, 234, 180] },
+    { "label": "Bus", "icon": "bus", "color": "blue", "values": [1020, 1014, 950, 872, 1011, 958, 900] },
+    { "label": "Train", "icon": "train", "color": "pink", "values": [1750, 1840, 1690, 2100, 2540, 2310, 2160] },
+    { "label": "Plane", "icon": "plane", "color": "teal", "values": [730, 718, 753, 742, 920, 875, 990] }
+  ]
+}
