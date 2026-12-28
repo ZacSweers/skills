@@ -30,7 +30,7 @@ Check readability at thumbnail size. Avoid muddy gold and brown fills.
 
 ## Narrate videos
 
-Speak to a peer at a brisk conversational pace. Use plain language for unfamiliar concepts. Let the listener follow the drawing while you explain why the next step matters. Read [voice and captions](references/voice.md) before writing the script. Respect requests for silence, a supplied recording or a specific voice. For new narration, use your harness's speech generation tool if it has one, like Sound in Codex. Otherwise use [local Kokoro](references/voice.md#local-narration-with-kokoro). Time the animation to the finished take. Choose captions separately from audio. Default to word highlighting in portrait videos and a selectable subtitle track in narrated landscape videos. Keep captions off in stills unless requested.
+Read [voice and captions](references/voice.md) before writing the script. It covers pacing and which voice to use. Let the listener follow the drawing while you explain why the next step matters. Respect requests for silence. Time the animation to the finished take. Choose captions separately from audio. Default to word highlighting in portrait videos and a selectable subtitle track in narrated landscape videos. Keep captions off in stills unless requested.
 
 ## Render
 

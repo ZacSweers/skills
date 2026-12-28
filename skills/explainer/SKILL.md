@@ -21,9 +21,9 @@ Use the conversation and relevant sources to check the explanation. Keep hypothe
 
 Let the drawing show what happens and use the narration to explain why. For example, trace both requests to one client as you explain that the cart and catalog share a cache.
 
-Keep the requested palette or the colors of an existing piece. For a new piece with no palette, [pick one random accent](../sketch-viz/SKILL.md#color-the-drawing) before drawing. Reuse it for every scene, cover and revision. Reserve green and orange for explicit requests or supplied artwork. Apply this rule to interactive walkthroughs too.
+Choose colors as [sketch-viz describes](../sketch-viz/SKILL.md#color-the-drawing). Apply those rules to interactive walkthroughs too.
 
-Speak to a peer who’s short on time. Explain unfamiliar ideas in everyday language and move straight to the next consequence. Use quick, connected phrases and let a dry aside land without explaining the joke. Follow [the narration guide](../sketch-viz/references/voice.md#record-the-explanation) for pacing and voice.
+Speak to a peer who’s short on time. Explain unfamiliar ideas in everyday language and move straight to the next consequence. Follow [the narration guide](../sketch-viz/references/voice.md#record-the-explanation) for pacing and voice.
 
 ## Choose how to make the video
 
@@ -38,7 +38,7 @@ Inspect a middle frame. If the subject could be swapped out by changing only the
 
 1. Write the script for one listener. Give each sentence a job and cut any recap the viewer can see on screen.
 2. Pair each phrase with one visible change. For example, as you say “The older search finished last,” show its results replacing the newer ones. Keep the layout stable, labels short, and the result visible long enough to read.
-3. Respect requests for silence, a supplied recording or a specific voice. For new narration, use your harness's speech generation tool if it has one, like Sound in Codex. Otherwise use the [Kokoro helper](../sketch-viz/references/voice.md#local-narration-with-kokoro). Time the action to the finished recording. If narration is unavailable, keep the requested caption settings and explain what prevented speech.
+3. Respect requests for silence, a supplied recording or a specific voice. Choose the voice as the narration guide describes. Time the action to the finished recording. If narration is unavailable, keep the requested caption settings and explain what prevented speech.
 4. Render a playable MP4 with the narration embedded. For example, animate a diagram with SVG or Canvas, capture frames at fixed timestamps, and use FFmpeg to encode H.264 video with AAC audio.
 5. Check the exported file's duration and streams with `ffprobe` or equivalent. Review it once at normal speed. Make sure the explanation makes sense without pausing, the labels are readable, and the last word is audible. Fix any clipping or drift before delivery.
 
