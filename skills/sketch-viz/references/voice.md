@@ -2,6 +2,8 @@
 
 ## Record the explanation
 
+Use one narrator for the whole video. Write the script as one person talking, with no dialogue or speaker labels. Use the same provider, voice ID and settings for every take, including retakes and continuations. If one take has to change voice, record them all again.
+
 1. Match the audience the user names. Assume an adult peer who can follow a quick argument. For a general audience, simplify the terminology and keep the pace. Start with a situation that raises a question. Anticipate the listener’s next objection and answer it directly. Let the drawing carry names and supporting numbers.
 2. Use the supplied recording or requested speaker first. For new speech, use your harness's speech generation tool if it has one, like Sound's `audiogen:generate-audio` skill in Codex. Use [local Kokoro](#local-narration-with-kokoro) when requested or when there is no such tool. For an open role, listen for a relaxed speaking register and an easy, connected delivery.
 3. Direct the speaker to make a point to a colleague on the way to a meeting. Keep an ordinary speaking volume and a close mic. Run short words together. Vary the sentence lengths, answer quick questions immediately and let dry humor pass without a change in voice. Avoid exaggerated emphasis, drawn-out syllables and a pause after every clause.

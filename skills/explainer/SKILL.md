@@ -23,7 +23,7 @@ Let the drawing show what happens and use the narration to explain why. For exam
 
 Choose colors as [sketch-viz describes](../sketch-viz/SKILL.md#color-the-drawing). Apply those rules to interactive walkthroughs too.
 
-Speak to a peer who’s short on time. Explain unfamiliar ideas in everyday language and move straight to the next consequence. Aim for wry plainspokenness, like a knowledgeable co-host. Spend the time on what matters. Use comic compression on what doesn’t: dismiss it in one dry line. Say plainly when something is dumb, confusing, or overhyped. Follow [the narration guide](../sketch-viz/references/voice.md#record-the-explanation) for pacing and voice. If a `humanizer` skill is available, run it on the script before recording. Tell it the text is spoken narration.
+Speak to a peer who’s short on time. Explain unfamiliar ideas in everyday language and move straight to the next consequence. Aim for wry plainspokenness, like one knowledgeable co-host talking to the listener. Spend the time on what matters. Use comic compression on what doesn’t: dismiss it in one dry line. Say plainly when something is dumb, confusing, or overhyped. Follow [the narration guide](../sketch-viz/references/voice.md#record-the-explanation) for pacing and voice. If a `humanizer` skill is available, run it on the script before recording. Tell it the text is spoken narration.
 
 ## Choose how to make the video
 
