@@ -1,6 +1,7 @@
 ---
 name: sketch-viz
 description: Create hand-drawn diagrams, charts and narrated videos in landscape or portrait. Use for illustrated technical flows, data comparisons and whiteboard animations.
+compatibility: Needs Node and Chrome or Chromium. MP4 needs FFmpeg with libx264. Local narration needs uv.
 ---
 
 # Sketch Viz

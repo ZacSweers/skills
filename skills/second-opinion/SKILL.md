@@ -1,6 +1,7 @@
 ---
 name: second-opinion
 description: "Consult other coding-agent CLIs (Codex, Gemini as `agy`, Claude Code) for a second opinion on a plan, design, bug theory, question, diff, or document. Use when the user asks for a second opinion, a cross-model consult or review, or names codex, gemini, claude, astra, or neon as a consultant, reviewer, or editor. Also use before running `codex exec` or `agy --print` headlessly."
+compatibility: Needs at least one other agent CLI (codex, agy, or claude).
 ---
 
 # Second opinion
